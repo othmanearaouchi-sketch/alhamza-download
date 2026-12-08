@@ -5,41 +5,42 @@
    ========================================================================== */
 
 :root {
-  /* ── الألوان الرئيسية للهوية الرسمية ────────────────────────── */
-  --primary: #D9531E;               /* الطين المغربي الدافئ الأصيل (Terracotta) */
-  --primary-hover: #BF4413;         /* درجة أغمق للأزرار عند التحويم */
-  --primary-light: #FFECE3;         /* خلفية ناعمة للشارات التوضيحية */
-  --primary-subtle: rgba(217, 83, 30, 0.12);
+  /* ── الألوان الرئيسية للهوية الرسمية (الأصفر المشع والبرتقالي) ── */
+  --primary: #F97316;               /* البرتقالي المشع */
+  --primary-hover: #EA580C;         /* درجة أغمق للأزرار عند التحويم */
+  --primary-light: #FFF7ED;         /* خلفية ناعمة للشارات التوضيحية */
+  --primary-subtle: #FFFAF5;
+  --primary-border: #FED7AA;
 
-  --accent-gold: #D99B26;           /* الذهب الدافئ / شارات التقييم والموثوقية */
-  --accent-gold-light: #FFF8EB;
-  --accent-gold-subtle: rgba(217, 155, 38, 0.15);
+  --accent-gold: #E8B23D;           /* الأصفر الذهبي المشع (لون أيقونة التطبيق) */
+  --accent-gold-light: #FEF3C7;
+  --accent-gold-subtle: #FFFBEB;
 
-  --accent-green: #1F9D55;          /* أخضر واتساب والمعاملات الآمنة الناجحة */
-  --accent-green-light: #EBF8F0;
-  --accent-green-subtle: rgba(31, 157, 85, 0.12);
+  --accent-green: #15803D;          /* أخضر طبيعي مريح لواتساب والمعاملات الآمنة */
+  --accent-green-light: #DCFCE7;
+  --accent-green-subtle: #F0FDF4;
 
-  --accent-blue: #0284C7;           /* أزرق ميديافاير والروابط السريعة */
+  --accent-blue: #0284C7;           /* أزرق ميديافاير وسيرفرات التحميل */
   --accent-blue-hover: #0369A1;
   --accent-blue-light: #E0F2FE;
 
-  /* ── درجات الخلفيات والأسطح الحقيقية ───────────────────────── */
-  --bg-main: #0B131F;              /* كحلي أطلسي داكن فخم يمنح ثباتاً ووضوحاً */
-  --bg-surface: #111D2E;           /* لون البطاقات والقوائم */
-  --bg-surface-elevated: #162438;  /* لون البطاقات عند التحويم والطبقات المرتفعة */
-  --bg-card-contrast: #1A2B42;     /* تباين خاص لبطاقات المعاينة */
+  /* ── درجات الخلفيات والأسطح الإنسانية المريحة للعين ──────────── */
+  --bg-main: #FBFBF9;              /* خلفية طبيعية مريحة للعين مستوحاة من رمال وألوان المغرب */
+  --bg-surface: #FFFFFF;           /* بطاقات بيضاء نقية وواضحة جداً */
+  --bg-surface-elevated: #F3F4F6;  /* أسطح ثانوية ناعمة ومرتفعة */
+  --bg-card-contrast: #F8FAFC;     /* تباين هادئ وأنيق لبطاقات المعاينة */
 
-  /* ── تدرجات النصوص والتباين ────────────────────────────────── */
-  --text-main: #FFFFFF;            /* أبيض ناصع للعناوين الرئيسية (تباين 14:1) */
-  --text-body: #CBD5E1;            /* رمادي ناعم مريح للقراءة الطويلة (تباين 8.5:1) */
-  --text-muted: #8FA0B5;           /* نصوص فرعية وتوضيحية مع الحفاظ على المقروئية */
-  --text-primary-color: #FF8F60;   /* نصوص ملونة بلون الهوية فوق الخلفيات الداكنة */
+  /* ── تدرجات النصوص والتباين البصري عالي الوضوح ──────────────── */
+  --text-main: #0F172A;            /* كحلي فاحم مريح جداً للقراءة (تباين 14.5:1) */
+  --text-body: #334155;            /* رمادي داكن متوازن لقراءة طويلة ومريحة */
+  --text-muted: #64748B;           /* نصوص فرعية وتوضيحية متوازنة المقروئية */
+  --text-primary-color: #D9531E;   /* لون الهوية متناسق وجذاب فوق الخلفيات الفاتحة */
 
-  /* ── الحدود والظلال الواقعية المادية ──────────────────────── */
-  --border-subtle: rgba(255, 255, 255, 0.08);
-  --border-medium: rgba(255, 255, 255, 0.14);
-  --border-primary: rgba(217, 83, 30, 0.35);
-  --border-gold: rgba(217, 155, 38, 0.3);
+  /* ── الحدود والظلال الواقعية الطبيعية ──────────────────────── */
+  --border-subtle: #E2E8F0;
+  --border-medium: #CBD5E1;
+  --border-primary: rgba(224, 86, 36, 0.28);
+  --border-gold: rgba(217, 119, 6, 0.25);
 
   --radius-xs: 6px;
   --radius-sm: 10px;
@@ -48,11 +49,11 @@
   --radius-xl: 28px;
   --radius-pill: 9999px;
 
-  /* ظلال ناعمة متعددة الطبقات بدلاً من التوهج النيوني للذكاء الاصطناعي */
-  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3), 0 1px 2px rgba(0, 0, 0, 0.2);
-  --shadow-md: 0 4px 14px rgba(0, 0, 0, 0.35), 0 2px 6px rgba(0, 0, 0, 0.2);
-  --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.45), 0 4px 12px rgba(0, 0, 0, 0.25);
-  --shadow-elevated: 0 20px 48px rgba(0, 0, 0, 0.55), 0 8px 16px rgba(0, 0, 0, 0.3);
+  /* ظلال ناعمة إنسانية ثلاثية الأبعاد بدلاً من الإشعاعات النيونية المصطنعة */
+  --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.05), 0 1px 2px rgba(15, 23, 42, 0.03);
+  --shadow-md: 0 4px 14px rgba(15, 23, 42, 0.06), 0 2px 6px rgba(15, 23, 42, 0.04);
+  --shadow-lg: 0 12px 30px rgba(15, 23, 42, 0.08), 0 4px 10px rgba(15, 23, 42, 0.04);
+  --shadow-elevated: 0 20px 40px rgba(15, 23, 42, 0.12), 0 8px 16px rgba(15, 23, 42, 0.06);
 
   /* الخطوط الإنسانية العربية الأنيقة والمقروءة */
   --font-family: 'Tajawal', 'Readex Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
@@ -70,7 +71,7 @@
 html {
   scroll-behavior: smooth;
   font-size: 16px;
-  color-scheme: dark;
+  color-scheme: light;
 }
 
 body {
@@ -83,8 +84,8 @@ body {
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
   background-image: 
-    radial-gradient(1000px 600px at 80% -50px, rgba(217, 83, 30, 0.07), transparent 70%),
-    radial-gradient(800px 500px at 15% 400px, rgba(2, 132, 199, 0.05), transparent 60%);
+    radial-gradient(1000px 600px at 80% -50px, rgba(224, 86, 36, 0.04), transparent 70%),
+    radial-gradient(800px 500px at 15% 400px, rgba(217, 119, 6, 0.03), transparent 60%);
   background-attachment: fixed;
 }
 
@@ -131,7 +132,7 @@ button {
   position: sticky;
   top: 0;
   z-index: 1000;
-  background-color: rgba(11, 19, 31, 0.92);
+  background-color: rgba(255, 255, 255, 0.94);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   border-bottom: 1px solid var(--border-subtle);
@@ -157,8 +158,8 @@ button {
   height: 46px;
   border-radius: 12px;
   object-fit: cover;
-  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.35);
-  border: 1.5px solid var(--border-medium);
+  box-shadow: 0 3px 10px rgba(15, 23, 42, 0.08);
+  border: 1.5px solid var(--border-subtle);
 }
 
 .brand-title-group {
@@ -250,8 +251,8 @@ button {
 
 .mobile-menu-toggle {
   display: none;
-  background: rgba(255, 255, 255, 0.05);
-  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-medium);
   color: var(--text-main);
   padding: 8px;
   border-radius: var(--radius-sm);
@@ -417,9 +418,9 @@ button {
   width: 292px;
   border-radius: 40px;
   padding: 10px;
-  background: #0D1624;
-  border: 3px solid rgba(255, 255, 255, 0.12);
-  box-shadow: var(--shadow-elevated);
+  background: #1E293B;
+  border: 4px solid #334155;
+  box-shadow: 0 20px 50px -10px rgba(15, 23, 42, 0.22);
   transition: var(--transition-normal);
 }
 
@@ -853,9 +854,10 @@ button {
 }
 
 .server-meta-tags span {
-  background: rgba(255, 255, 255, 0.05);
+  background: var(--bg-surface-elevated);
   padding: 4px 10px;
   border-radius: var(--radius-xs);
+  border: 1px solid var(--border-subtle);
 }
 
 .server-action-btn {
@@ -881,14 +883,14 @@ button {
 }
 
 .server-action-btn.btn-secondary {
-  background: rgba(255, 255, 255, 0.07);
+  background: var(--bg-surface);
   color: var(--text-main);
-  border: 1px solid var(--border-subtle);
+  border: 1px solid var(--border-medium);
 }
 
 .server-action-btn.btn-secondary:hover {
-  background: rgba(255, 255, 255, 0.12);
-  border-color: var(--border-medium);
+  background: var(--bg-surface-elevated);
+  border-color: var(--border-primary);
 }
 
 /* شريط فحص QR Code */
@@ -1326,10 +1328,23 @@ button {
    التذييل الشامل للموقع (Footer)
    ========================================================================== */
 .site-footer {
-  background-color: #070D15;
+  background-color: #0F172A;
   border-top: 1px solid var(--border-subtle);
   padding: 56px 0 30px;
   margin-top: 60px;
+  color: #94A3B8;
+}
+
+.site-footer .brand-name {
+  color: #FFFFFF;
+}
+
+.site-footer .brand-tagline {
+  color: #94A3B8;
+}
+
+.site-footer .brand-logo-img {
+  border-color: rgba(255, 255, 255, 0.15);
 }
 
 .footer-top-grid {
@@ -1346,7 +1361,7 @@ button {
 }
 
 .footer-brand-info p {
-  color: var(--text-body);
+  color: #94A3B8;
   font-size: 0.94rem;
   line-height: 1.75;
   max-width: 440px;
@@ -1355,7 +1370,7 @@ button {
 .footer-col-title {
   font-size: 1.08rem;
   font-weight: 700;
-  color: var(--text-main);
+  color: #FFFFFF;
   margin-bottom: 18px;
   position: relative;
   display: inline-block;
@@ -1379,27 +1394,27 @@ button {
 }
 
 .footer-menu a {
-  color: var(--text-body);
+  color: #94A3B8;
   font-size: 0.92rem;
   transition: var(--transition-fast);
 }
 
 .footer-menu a:hover {
-  color: var(--text-main);
+  color: #FFFFFF;
   transform: translateX(-4px);
   display: inline-block;
 }
 
 .footer-bottom-bar {
   padding-top: 26px;
-  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
   display: flex;
   align-items: center;
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 16px;
   font-size: 0.88rem;
-  color: var(--text-muted);
+  color: #94A3B8;
 }
 
 /* ==========================================================================
@@ -2069,3 +2084,310 @@ button {
   }
 }
 
+
+
+/* ==========================================================================
+   تطويرات واجهة المستخدم والمقارنة ومعرض الشاشات الحديثة
+   ========================================================================== */
+
+@media (min-width: 992px) {
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 48px;
+    text-align: right;
+  }
+  .hero-text-content {
+    align-items: flex-start;
+    text-align: right;
+    margin: 0;
+  }
+  .hero-subtitle {
+    margin: 0 0 32px;
+  }
+  .hero-cta-group {
+    justify-content: flex-start;
+  }
+  .hero-trust-chips {
+    justify-content: flex-start;
+  }
+  .hero-visual {
+    display: flex;
+    justify-content: center;
+  }
+}
+
+.floating-mockup-badge {
+  position: absolute;
+  top: 15%;
+  right: -24px;
+  background: #FFFFFF;
+  border: 1.5px solid var(--primary-border);
+  border-radius: var(--radius-pill);
+  padding: 8px 16px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--primary);
+  box-shadow: var(--shadow-md);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  z-index: 10;
+  animation: floatBadge 3.5s ease-in-out infinite alternate;
+}
+
+@keyframes floatBadge {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-8px); }
+}
+
+/* معرض الشاشات التفاعلي */
+.screens-showcase-section {
+  padding: 80px 0;
+  background: #F1F5F9;
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.showcase-tabs-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 40px;
+}
+
+.showcase-tab-btn {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-medium);
+  color: var(--text-body);
+  font-family: var(--font-family);
+  font-size: 0.95rem;
+  font-weight: 600;
+  padding: 12px 24px;
+  border-radius: var(--radius-pill);
+  cursor: pointer;
+  transition: var(--transition-fast);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.showcase-tab-btn:hover {
+  background: var(--primary-light);
+  color: var(--primary);
+  border-color: var(--primary);
+}
+
+.showcase-tab-btn.active {
+  background: var(--primary);
+  color: #fff;
+  border-color: var(--primary);
+  box-shadow: 0 4px 14px rgba(224, 86, 36, 0.35);
+}
+
+.showcase-display-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.showcase-phone-frame {
+  width: 310px;
+  max-width: 90vw;
+  background: #1E293B;
+  border: 4px solid #334155;
+  border-radius: 42px;
+  padding: 12px;
+  box-shadow: 0 20px 50px -10px rgba(15, 23, 42, 0.22);
+  position: relative;
+}
+
+.showcase-screen-inner {
+  border-radius: 30px;
+  overflow: hidden;
+  aspect-ratio: 460 / 920;
+  background: #111;
+  position: relative;
+}
+
+.showcase-screen-inner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 0.3s ease;
+}
+
+.showcase-screen-desc {
+  max-width: 600px;
+  text-align: center;
+  margin-top: 24px;
+}
+
+.showcase-screen-desc h3 {
+  font-size: 1.25rem;
+  color: var(--text-main);
+  margin-bottom: 6px;
+}
+
+.showcase-screen-desc p {
+  color: var(--text-body);
+  font-size: 0.95rem;
+}
+
+/* قسم المقارنة مع المنصات التقليدية */
+.comparison-section {
+  padding: 85px 0;
+}
+
+.comparison-table-wrapper {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-medium);
+  border-radius: var(--radius-xl);
+  overflow-x: auto;
+  box-shadow: var(--shadow-lg);
+}
+
+.comparison-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: right;
+  font-size: 0.96rem;
+}
+
+.comparison-table th, 
+.comparison-table td {
+  padding: 18px 24px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.comparison-table th {
+  background: var(--bg-surface-elevated);
+  color: var(--text-main);
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+.comparison-table th.col-highlight {
+  background: var(--primary-light);
+  color: var(--primary);
+  border-bottom: 2px solid var(--primary);
+}
+
+.comparison-table td.col-highlight {
+  background: #FFFDFB;
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.comparison-table tr:last-child td {
+  border-bottom: none;
+}
+
+.badge-check {
+  color: var(--accent-green);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+}
+
+.badge-cross {
+  color: #ef4444;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  opacity: 0.85;
+}
+
+/* ==========================================================================
+   شريط التحميل العائم في أسفل الشاشة للهواتف (Mobile Sticky Download Bar)
+   ========================================================================== */
+.mobile-sticky-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-top: 1px solid var(--border-subtle);
+  padding: 10px 16px;
+  z-index: 1200;
+  box-shadow: 0 -4px 20px rgba(15, 23, 42, 0.08);
+  transform: translateY(110%);
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .mobile-sticky-bar {
+    display: block;
+  }
+  .mobile-sticky-bar.visible {
+    transform: translateY(0);
+  }
+}
+
+.mobile-sticky-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.sticky-app-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sticky-app-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  object-fit: cover;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  border: 1px solid var(--border-subtle);
+}
+
+.sticky-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.sticky-app-name {
+  font-size: 0.92rem;
+  font-weight: 800;
+  color: var(--text-main);
+  line-height: 1.2;
+}
+
+.sticky-app-meta {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.sticky-download-btn {
+  background: var(--primary);
+  color: #FFFFFF !important;
+  font-size: 0.88rem;
+  font-weight: 700;
+  padding: 9px 18px;
+  border-radius: var(--radius-pill);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  box-shadow: 0 3px 12px rgba(224, 86, 36, 0.32);
+  white-space: nowrap;
+  transition: var(--transition-fast);
+}
+
+.sticky-download-btn:hover {
+  background: var(--primary-hover);
+  transform: translateY(-1px);
+}

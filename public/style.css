@@ -104,8 +104,12 @@ button {
   font-family: inherit;
   cursor: pointer;
   border: none;
-  outline: none;
   background: transparent;
+}
+
+:where(a, button, input, select, textarea, [tabindex]):focus-visible {
+  outline: 3px solid var(--accent-blue);
+  outline-offset: 3px;
 }
 
 .container {
@@ -254,7 +258,9 @@ button {
   background: var(--bg-surface);
   border: 1px solid var(--border-medium);
   color: var(--text-main);
-  padding: 8px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 10px;
   border-radius: var(--radius-sm);
   cursor: pointer;
   line-height: 1;
@@ -2390,4 +2396,19 @@ button {
 .sticky-download-btn:hover {
   background: var(--primary-hover);
   transform: translateY(-1px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
 }

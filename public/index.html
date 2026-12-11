@@ -108,6 +108,10 @@
       transition: background 0.2s, transform 0.15s;
       box-shadow: 0 6px 16px rgba(224, 86, 36, 0.25);
     }
+    :where(a, button, input, select, textarea, [tabindex]):focus-visible {
+      outline: 3px solid #075985;
+      outline-offset: 3px;
+    }
     .download-btn:hover {
       background: var(--primary-dark);
       transform: translateY(-1px);
@@ -192,6 +196,15 @@
     @media (max-width: 520px) {
       .hero h1 { font-size: 1.5rem; }
       .download-btn { width: 100%; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+      }
     }
   </style>
 </head>

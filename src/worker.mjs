@@ -61,7 +61,7 @@ export default {
     const productMatch = url.pathname.match(/^\/product\/([0-9a-f-]{36})$/i);
     if (productMatch && request.method === "GET") {
       const productId = productMatch[1];
-      const apkUrl = "https://wyxhfsqzqvnzrwyvshqd.supabase.co/storage/v1/object/public/app-releases/11/1797135830594_alhamza-user-1.0.6-build11.apk";
+      const apkUrl = "https://raw.githubusercontent.com/othmanearaouchi-sketch/alhamza-download/main/releases/alhamza-user-1.0.8-build13-arm64.apk";
       return new Response(`<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
@@ -98,3 +98,4 @@ export default {
     return env.ASSETS.fetch(request);
   }
 };
+
